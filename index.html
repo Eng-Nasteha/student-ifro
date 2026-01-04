@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Information</title>
+
+<!-- Google Font for modern look -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Body */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #384754, #90d5d8);
+  overflow-x: hidden;
+}
+
+/* Title */
+h1 {
+  position: absolute;
+  top: 30px;
+  font-size: 40px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  width: 100%;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+}
+
+/* Form Container */
+.hero {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  padding: 40px 30px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Labels */
+.hero label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Inputs, Select, Textarea */
+.hero input,
+.hero select,
+.hero textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.4);
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Placeholder color */
+.hero input::placeholder,
+.hero textarea::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+/* Focus effect */
+.hero input:focus,
+.hero select:focus,
+/* .hero textarea:focus {
+  border-color: #00f2fe;
+  box-shadow: 0 0 10px rgba(0,242,254,0.5);
+} */
+
+/* Gender */
+.gender {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 18px;
+}
+
+.gender label {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.gender input[type="radio"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* Button */
+.hero button {
+  width: 25%;
+  height: 8px;
+  padding: 15px;
+  align-items: center;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  padding-bottom: 28px;
+  margin: 8px auto;
+}
+
+.hero button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+.hero button:active {
+  transform: scale(0.98);
+}
+
+/* Textarea */
+.hero textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+/* Responsive */
+@media(max-width:600px) {
+  h1 { font-size: 28px; top: 20px; }
+  .hero { padding: 30px 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Student Information</h1>
+
+<form class="hero">
+
+<label>Student ID</label>
+<input type="number" placeholder="Enter your ID" required>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your Name" required>
+
+<label>Address</label>
+<select>
+  <option>Waberi</option>
+  <option>Hodan</option>
+  <option>Holwadaag</option>
+  <option>Karaan</option>
+</select>
+
+<label>Age</label>
+<input type="number" placeholder="Enter your age" required>
+
+<!-- Gender -->
+<label>Gender</label>
+<div class="gender">
+  <label><input type="radio" name="gender" value="male" required> Male</label>
+  <label><input type="radio" name="gender" value="female"> Female</label>
+</div>
+
+<label>Date</label>
+<input type="date" required>
+
+<label>Department</label>
+<select required>
+  <option>Computer Science</option>
+  <option>IT</option>
+  <option>Law</option>
+  <option>Engineering</option>
+</select>
+
+<label>Comment</label>
+<textarea placeholder="Write your comment"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
